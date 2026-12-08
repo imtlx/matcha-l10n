@@ -1431,6 +1431,8 @@
   "adv.kleispack.wax_tool.desc": "蝋を塗られた装備は「覚醒」せず、聖なる力は隠れたままとなる",
   "adv.kleispack.hone_tool_max": "完全覚醒",
   "adv.kleispack.hone_tool_max.desc": "装備を「完全覚醒」させ、その真なる力を解き放つ",
+  "adv.kleispack.place_nest": "鳥は古巣に",
+  "adv.kleispack.place_nest.desc": "ほとんどの鳥は近くに巣があることが好きですが、「世話焼き」タイプの鳥は少し警戒心が強いようです",
   "item.kleispack.house_of_wisdom_map": "文殿の地図",
   "item.kleispack.seminary_map": "神学院の地図",
   "adv.kleispack.craft_cross": "初歩的な魔除け術",

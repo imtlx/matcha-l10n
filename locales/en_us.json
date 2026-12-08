@@ -1384,7 +1384,7 @@
   "adv.kleispack.breed_animals": "Stockman",
   "adv.kleispack.breed_animals.desc": "Animals love to snack on their favorite Foods, but only particularly heafty Foods will encourage them to reproduce",
   "adv.kleispack.place_trough": "Feeding Time!",
-  "adv.kleispack.place_trough.desc": "Use Troughs to compell nearby Animals to stick around",
+  "adv.kleispack.place_trough.desc": "Use Troughs to compel nearby Animals to stick around",
   "adv.kleispack.cow_eats_block": "Picky Cattle",
   "adv.kleispack.cow_eats_block.desc": "Unlike other animals, Cattle are only sated on their own terms. Placing edible blocks near a Trough, or growing their favorite Crop might encourage them to take a bite. Just make sure they have enough space to roam after",
   "adv.kleispack.pig_play_in_mud": "Happy Pigs",
@@ -1432,6 +1432,8 @@
   "adv.kleispack.hone_tool_max.desc": "Hone a piece of Equipment to its full Potential",
   "adv.kleispack.place_nest": "A Bed for Birds",
   "adv.kleispack.place_nest.desc": "Most Birds love having a nest nearby. Mamas, though, tend to be a bit defensive",
+  "item.minecraft.smithing_template.armor_trim.additions_slot_description": "Add Smithing Trim Color",
+  "item.minecraft.smithing_template.armor_trim.ingredients": "Smithing Trim Colors",
   "item.kleispack.house_of_wisdom_map": "Archive Map",
   "adv.kleispack.craft_cross": "Rudimentary Apotropaics",
   "adv.kleispack.craft_cross.desc": "Holy objects will Slow and Burn nearby Undead. Equipment vital for Katabasis",
@@ -1454,6 +1456,5 @@
   "item.kleispack.curry_ice_cream": "Curry Ice Cream",
   "item.kleispack.chocolate_ice_cream": "Chocolate Ice Cream",
   "item.kleispack.sweet_berry_ice_cream": "Sweet Berry Ice Cream",
-  "item.kleispack.sweet_berry_oatmeal": "Sweet Berry Oatmeal",
-  "item.minecraft.smithing_template.armor_trim.additions_slot_description": "Add a Smithing Trim Color"
+  "item.kleispack.sweet_berry_oatmeal": "Sweet Berry Oatmeal"
 }

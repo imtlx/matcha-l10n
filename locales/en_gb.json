@@ -976,6 +976,8 @@
   "adv.kleispack.kettle": "Distilled Flavours",
   "adv.kleispack.kettle.desc": "A boiling Kettle can make Flavours more potent, at the cost of not being very filling",
   "item.kleispack.matcha_latte": "Matcha Flavoured Latte",
+  "item.minecraft.smithing_template.armor_trim.additions_slot_description": "Add Smithing Trim Colour",
+  "item.minecraft.smithing_template.armor_trim.ingredients": "Smithing Trim Colours",
   "adv.kleispack.with_songs.root": "With Songs",
   "adv.kleispack.with_songs.trade_with_cartographer": "Forgotten Rumours",
   "adv.kleispack.with_songs.trade_with_cartographer.desc": "Buy a map from an Archaeologist",
@@ -984,6 +986,5 @@
   "adv.kleispack.with_songs.obtain_tanakh.desc": "Desecrate an Abbey",
   "adv.kleispack.with_songs.kill_gaurdian.desc": "Defeat the Sea God",
   "XXX": "Canto III",
-  "adv.kleispack.obtain_topaz": "Canto IV",
-  "item.minecraft.smithing_template.armor_trim.additions_slot_description": "Add a Smithing Trim Colour"
+  "adv.kleispack.obtain_topaz": "Canto IV"
 }
