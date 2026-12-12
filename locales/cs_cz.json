@@ -853,12 +853,12 @@
   "block.minecraft.redstone_ore": "Sirné ložisko křemene",
   "gui.experience.level": "",
   "container.repair.cost": "",
-  "adv.kleispack.with_songs.root": "S písněmi",
-  "adv.kleispack.with_songs.trade_with_cartographer": "Zapomenuté fámy",
-  "adv.kleispack.with_songs.trade_with_cartographer.desc": "Kup mapu od archeologa",
+  "adv.kleispack.with_songs.kill_gaurdian.desc": "Poraž boha moří",
   "adv.kleispack.with_songs.obtain_apocrypha": "Canto I",
   "adv.kleispack.with_songs.obtain_tanakh": "Canto II",
-  "adv.kleispack.with_songs.kill_gaurdian.desc": "Poraž boha moří",
-  "XXX": "Canto III",
-  "adv.kleispack.obtain_topaz": "Canto IV"
+  "adv.kleispack.temp_canto_3": "Canto III",
+  "adv.kleispack.obtain_topaz": "Canto IV",
+  "adv.kleispack.with_songs.root": "S písněmi",
+  "adv.kleispack.with_songs.trade_with_cartographer": "Zapomenuté fámy",
+  "adv.kleispack.with_songs.trade_with_cartographer.desc": "Kup mapu od archeologa"
 }

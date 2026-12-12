@@ -772,7 +772,6 @@
   "adv.kleispack.obtain_paneer_mahkani.desc": "Prepara il Paneer Makhani: ogni Piatto ha una valida Opzione Vegetariana.",
   "adv.kleispack.obtain_ramen": "Il Miglior Brodo!",
   "adv.kleispack.obtain_ramen.desc": "Prepara il Ramen.",
-  "adv.kleispack.obtain_ruby.desc": "Saccheggia i Resti di Pandemonio.",
   "adv.kleispack.obtain_silver": "Il Metallo Protettore",
   "adv.kleispack.obtain_silver.desc": "Finalmente, l'Argento.",
   "adv.kleispack.obtain_smithing_table": "Metallurgia Maestra",
@@ -842,9 +841,10 @@
   "block.minecraft.redstone_ore": "Deposito di Zolfo in Quarzo",
   "gui.experience.level": "",
   "container.repair.cost": "",
+  "adv.kleispack.with_songs.kill_gaurdian.desc": "Sconfiggi il Dio Del Mare",
+  "adv.kleispack.with_songs.raid_bastion.desc": "Saccheggia i Resti di Pandemonio.",
   "adv.kleispack.with_songs.obtain_apocrypha": "Canto I",
   "adv.kleispack.with_songs.obtain_tanakh": "Canto II",
-  "adv.kleispack.with_songs.kill_gaurdian.desc": "Sconfiggi il Dio Del Mare",
-  "XXX": "Canto III",
+  "adv.kleispack.temp_canto_3": "Canto III",
   "adv.kleispack.obtain_topaz": "Canto IV"
 }
